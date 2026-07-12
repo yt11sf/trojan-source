@@ -13,7 +13,7 @@
     "react-lazyload": "^3.2.0",
     "react-router": "5.2.0",
     "react-router-dom": "5.2.0",
-    "react-scripts": "4.0.3",
+    "react-scripts": "5.0.1",
     "react-typist": "^2.0.5",
     "reactstrap": "8.9.0",
     "supports-webp-sync": "^1.0.2"
@@ -50,7 +50,7 @@
   },
   "devDependencies": {
     "bootstrap": "4.6.0",
-    "gulp": "4.0.2",
+    "gulp": "5.0.1",
     "gulp-append-prepend": "1.0.8",
     "react-snap": "^1.23.0"
   },
